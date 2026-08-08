@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title description">
+  <title id="title">Glen E. Grant</title>
+  <desc id="description">Tools with a job to do.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#121c31"/>
+      <stop offset="0.56" stop-color="#171425"/>
+      <stop offset="1" stop-color="#21163a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.86" cy="0.18" r="0.58">
+      <stop offset="0" stop-color="#a371f7" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#a371f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" rx="16" fill="url(#surface)"/>
+  <rect width="1280" height="320" rx="16" fill="url(#glow)"/>
+  <circle cx="1120" cy="104" r="68" fill="#e85d04" fill-opacity="0.95"/>
+  <path d="M728 350C852 181 1030 246 1306 55" fill="none" stroke="#e85d04" stroke-opacity="0.86" stroke-width="2"/>
+  <path d="M858 345C944 184 1104 261 1270 184" fill="none" stroke="#f0f6fc" stroke-opacity="0.18" stroke-width="1"/>
+  <path d="M1018 8C1010 113 1086 128 1175 184" fill="none" stroke="#e85d04" stroke-opacity="0.72" stroke-width="2"/>
+  <rect x="66" y="69" width="5" height="126" rx="2.5" fill="#e85d04"/>
+  <text x="97" y="104" fill="#f2cc60" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">GLEN E. GRANT CREATIVE</text>
+  <text x="97" y="167" fill="#f0f6fc" font-family="Georgia, serif" font-size="54">Tools with a job to do.</text>
+  <text x="99" y="213" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="21">Open tools for practical creative and development work.</text>
+</svg>
