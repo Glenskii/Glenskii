@@ -2,20 +2,16 @@
   <img src="./assets/profile-hero.svg" alt="Glen E. Grant, tools with a job to do" width="100%">
 </p>
 
-<p align="center">
-  Open work shaped by real project work: developer skills, practical MCP servers, and creative utilities.
-</p>
+I'm Glen Grant. I build software, make pictures and tell stories, out of Toronto. The tools here started as fixes for my own projects. Once they worked, I cleaned them up and put them out in the open.
 
-## Explore
+## What's here
 
 | | |
 |---|---|
-| **[Developer Skills](https://github.com/Glenskii/Glenski-Plugins)** | Portable release assurance, security, writing, and quality workflows. |
-| **[MCP Servers](https://github.com/Glenskii/Glenski-MCPs)** | Practical tools for independent development workflows. |
-| **[Creative Utilities](https://github.com/Glenskii/watermark-gienie)** | Focused local software for photographers and makers. |
+| **[Glenski Toolkit](https://github.com/Glenskii/Glenski-Toolkit)** | Skills for auditing, reviewing and shipping software, for any coding agent. |
+| **[Inbox Guardian](https://github.com/Glenskii/gmail-guardian)** | A Gmail spam and phishing filter that runs on your own computer and never deletes without your approval. |
+| **[Glenski MCPs](https://github.com/Glenskii/Glenski-MCPs)** | MCP servers with no API keys and no vendor lock-in. |
+| **[Watermark Gienie](https://github.com/Glenskii/watermark-gienie)** | Batch-stamp your photos with your logo. Free, open source, no internet needed. |
+| **[LLM Ops Toolkit](https://github.com/Glenskii/llm-ops-toolkit)** | Session recovery for Claude and Codex, plus a file-based operating process for project work. |
 
-## Current work
-
-[LLM Ops Toolkit](https://github.com/Glenskii/llm-ops-toolkit) brings local session recovery and a file-based operating process into one public home. The original Claude and Codex recovery repositories remain available for direct use.
-
-The pinned repositories below are the active public portfolio. More background and selected work: [profile.glenegrant.com](https://profile.glenegrant.com).
+More about me and the work behind these: [profile.glenegrant.com](https://profile.glenegrant.com).
