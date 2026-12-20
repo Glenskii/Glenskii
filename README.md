@@ -14,10 +14,6 @@ I build software for work I do myself. Photography gave me problems worth solvin
 
 I built a local Python tool to resize and watermark a folder of photos in one pass. It handles logo placement, opacity, margins, and image-dependent scaling, with multiple export formats and EXIF preservation where supported. The v2.0.0 release includes a Windows installer and a standalone executable. [Download the release](https://github.com/Glenskii/watermark-gienie/releases/tag/v2.0.0).
 
-### [Compactor PC](https://github.com/Glenskii/Compactor-PC) | Photo compositing and PDF editing
-
-I built an independent Windows implementation in Electron, React, and TypeScript for layered image work and PDF overlays. I concentrated on workflows where state matters: editable project reopening, PDF form values, and safe handling of unsaved documents. The v0.3.4 development preview passed 18 model and pixel tests plus targeted checks on the packaged Windows build. A two-page PDF fixture retained searchable text after export. [Read the verification report](https://github.com/Glenskii/Compactor-PC/blob/main/VERIFICATION.md).
-
 ### [LLM Ops Toolkit](https://github.com/Glenskii/llm-ops-toolkit) | Recoverable coding sessions
 
 I built local recovery tools for work that gets buried in archived AI sessions. The Codex tool uses the native App Server for archive and restore operations. In a controlled test, both transitions preserved the transcript byte count and SHA-256 digest. The test also identified a stale desktop sidebar that refreshed after restart. [Read the recovery evidence](https://github.com/Glenskii/session-rescue-for-codex/blob/main/VERIFICATION.md).
